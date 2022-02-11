@@ -1,5 +1,3 @@
-OSINT-TOOLS-CLI WIKI
-
 ## USAGE
 ### 1.CLONE
 ```
