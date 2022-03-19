@@ -166,9 +166,10 @@ HACK NERD FONT
 - [SITE URL](https://www.nerdfonts.com/font-downloads)  
 - [DIRECT DOWNLOAD](https://github.com/ryanoasis/nerd-fonts/releases/download/v2.1.0/Hack.zip)
 
-## DEV INFO
+## TESTED ON
 - MACOS (CATALINA OR BIGSUR)
 - ITERM2
+- VSCODE
 
 ## REFERNCE
 - https://github.com/cipher387/osint_stuff_tool_collection
