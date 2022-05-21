@@ -143,8 +143,8 @@ $ brew file install
 #### 3-1.EXPORT & SOURCE
 DESCRIBE IT ON `.zshrc` OR `.bashrc`
 ```
-export OSINTDIR="$HOME/OSINT-TOOLS-CLI"
-source $OSINTDIR/env.zsh
+export OSINT_DIR="$HOME/OSINT-TOOLS-CLI"
+source $OSINT_DIR/env.zsh
 ```
 
 #### 3-2.LOAD
